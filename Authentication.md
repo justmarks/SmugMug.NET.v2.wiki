@@ -15,3 +15,11 @@ All APIs (get, create, update, and delete) will work when using OAuth but you st
 
 `OAuthCredentials oAuthCredentials = new OAuthCredentials(CONSUMER_KEY, CONSUMER_SECRET, oauth_token, oauth_token_secret);
 SmugMugAPI apiOAuth = new SmugMugAPI(LoginType.OAuth, oAuthCredentials);`
+
+# Sample
+The [Authentication sample](https://github.com/justmarks/SmugMug.NET.v2/blob/master/SmugMug.NET.Samples/AuthenticationSample.cs) is checked into the [samples directory](https://github.com/justmarks/SmugMug.NET.v2/tree/master/SmugMug.NET.Samples) of the project. 
+
+The sample also includes a method to generate the OAuth token and secret by making calls using the [OAuth](http://www.nuget.org/packages/OAuth/) NuGet package.
+    NOTE: When running the sample the SmugMug website will open and you will have to login and then provide the 6-digit numeric key on the command line.
+
+Be sure to specify your key and secret in [app.config](https://github.com/justmarks/SmugMug.NET.v2/blob/master/SmugMug.NET.Samples/App.config)
