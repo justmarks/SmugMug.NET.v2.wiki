@@ -6,8 +6,8 @@ The best way to get familiar with the library is to see it in action so checkout
 # Using SmugMug.NET.v2
 * [Authentication](./Authentication)
 * [Viewing folders and albums](./Nodes)
-* [Viewing photos/videos in an album]()
+* [Viewing photos/videos in an album](./Images)
 * [Uploading files]() - *OAuth Required*
 * [Modifying metadata for files]() - *OAuth Required*
-* [Managing folders and albums]() - *OAuth Required*
+* [Managing folders and albums](./Nodes) - *OAuth Required*
 * [Managing your user profiles]() - *OAuth Required*
