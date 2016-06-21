@@ -5,8 +5,8 @@ Anonymous authentication allows read only access to public albums; all create, u
 
 Anonymous authentication is pretty simple to initialize, though you still need a [client key from SmugMug](https://api.smugmug.com/api/developer/apply)
 
-`OAuthCredentials oAuthCredentials = new OAuthCredentials(CONSUMER_KEY); // CONSUMER_KEY is the API Key received from SmugMug
-SmugMugAPI apiAnonymous = new SmugMugAPI(LoginType.Anonymous, new OAuthCredentials(CONSUMER_KEY));`
+`OAuthCredentials oAuthCredentials = new OAuthCredentials(CONSUMER_KEY); // CONSUMER_KEY is the API Key received from SmugMug`
+`SmugMugAPI apiAnonymous = new SmugMugAPI(LoginType.Anonymous, new OAuthCredentials(CONSUMER_KEY));``
 
 # OAuth authentication
 SmugMug currently supports [OAuth 1.0a](http://tools.ietf.org/html/rfc5849).  To learn more about OAuth, checkout [this guide](http://www.cubrid.org/blog/dev-platform/dancing-with-oauth-understanding-how-authorization-works/).
